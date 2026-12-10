@@ -1,6 +1,29 @@
+# Virtual environment
 .venv/
+venv/
+
+# Python
 __pycache__/
+*.py[cod]
+*.egg-info/
+
+# Tests and coverage
 .pytest_cache/
-*.pyc
+.coverage
+htmlcov/
+
+# Environment variables
 .env
-.DS_Store
+.env.*
+!.env.example
+
+# Build artifacts
+build/
+dist/
+
+# IDE
+.idea/
+
+# Temporary files
+*.log
+*.tmp
